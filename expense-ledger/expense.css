@@ -317,6 +317,14 @@ main {
   cursor: pointer;
 }
 
+input,
+select,
+textarea {
+  font-size: 16px !important;
+}
+
+
+/* IDS */
 #submit {
   background: linear-gradient(90deg in oklch, oklch(61.81% 0.1251 168.04) 0.0%, oklch(46.07% 0.0873 174.37) 25.0%, oklch(33.08% 0.0593 181.76) 50.0%, oklch(22.07% 0.0382 189.15) 75.0%, oklch(13.04% 0.0222 196.76) 100.0%);
   color: white;
