@@ -12,7 +12,9 @@ Each project is simple by design: small enough to read and understand in a few m
 |---|---|---|
 | [Simple Counter](./simple-counter/) | A minimal counter with increment, decrement, reset, and keyboard support | [Live →](https://vegazzs.github.io/vegas-playground/simple-counter/counter.html) |
 | [Temperature Converter](./temperature-converter/) | Live two-way converter between Celsius, Fahrenheit, and Kelvin | [Live →](https://vegazzs.github.io/vegas-playground/temperature-converter/temperature.html) |
-| [Dice Roller](./dice-roller/) | Simple dice roller with animated rolls and matching dice-face images| [Live →](https://vegazzs.github.io/vegas-playground/dice-roller/dice.html) |
+| [Dice Roller](./dice-roller/) | Simple dice roller with animated rolls and matching dice-face images | [Live →](https://vegazzs.github.io/vegas-playground/dice-roller/dice.html) |
+| [Expense Ledger](./expense-ledger/) | Personal income and expense tracker in Naira (`₦`) with live balance, category filters, and search | [Live →](https://vegazzs.github.io/vegas-playground/expense-ledger/expense.html) |
+
 
 *(More projects will be added here as they're built.)*
 
@@ -39,21 +41,28 @@ vegas-playground-projects/
 │   ├── coubter.css
 │   ├── counter.js
 │   └── README.md
-└── temperature-converter/
-|   ├── temperature.html
+├── temperature-converter/
+│   ├── temperature.html
 │   ├── temperature.css
 │   ├── temperature.js
 │   └── README.md
-
-├──dice-roller/
-├── dice.html
-├── dice.css
-├── dice.js
-├── assets/
-| └──bgs/
-│ └── diceImgs/
-└── README.md
+├── dice-roller/
+│   ├── dice.html
+│   ├── dice.css
+│   ├── dice.js
+│   ├── assets/
+│   │   ├── bgs/
+│   │   └── diceImgs/
+│   └── README.md
+├── expense-ledger/
+│   ├── expense.html
+│   ├── expense.css
+│   ├── expense.js
+│   ├── assets/
+│   │   └── preview.png
+│   └── README.md
 └── (more projects to come)
+
 ```
 
 ## Author

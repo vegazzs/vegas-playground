@@ -1,0 +1,379 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+:root {
+  --exp-green: #04160e;
+  --cream-bg: #f5f0e8;
+  --card-surface: #faf8f5;
+  --accent-gold: #d4af37;
+  --expense-red: #b91c1c;
+}
+
+body {
+  width: 100;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 15px;
+  background-color: var(--cream-bg);
+  font-size: 0.8rem;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.grey {
+  color: grey;
+  font-size: 0.6rem;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.393);
+  height: 60px;
+  margin: -15px -15px 0 -15px;
+  padding: 20px 15px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.logo-div,
+.dateAva-con {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.date {
+  font-size: 1rem;
+}
+
+.ava {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: rgb(10, 84, 10);
+  color: white;
+  font-size: 0.7rem;
+  text-align: center;
+  margin-left: 4px;
+}
+
+.menu {
+  margin-left: 8px;
+  font-size: 1.3rem;
+}
+
+.balance-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  /*gradient from cssgradient.io*/
+  background: linear-gradient(
+    135deg in oklch,
+    oklch(15.58% 0.0196 163.45) 0%,
+    oklch(16.14% 0.0211 163.12) 3.2%,
+    oklch(16.84% 0.0231 162.7) 6.5%,
+    oklch(17.66% 0.0253 162.2) 9.7%,
+    oklch(18.58% 0.0278 161.63) 12.9%,
+    oklch(19.59% 0.0306 161.02) 16.1%,
+    oklch(20.66% 0.0335 160.39) 19.4%,
+    oklch(21.78% 0.0367 159.74) 22.6%,
+    oklch(22.94% 0.0399 159.1) 25.8%,
+    oklch(24.1% 0.0433 158.49) 29%,
+    oklch(25.27% 0.0466 157.91) 32.3%,
+    oklch(26.43% 0.0501 157.37) 35.5%,
+    oklch(27.66% 0.0539 156.8) 38.7%,
+    oklch(28.95% 0.0579 156.22) 41.9%,
+    oklch(30.28% 0.0622 155.62) 45.2%,
+    oklch(31.64% 0.0665 155.03) 48.4%,
+    oklch(33.01% 0.0709 154.47) 51.6%,
+    oklch(34.39% 0.0752 153.94) 54.8%,
+    oklch(35.76% 0.0794 153.46) 58.1%,
+    oklch(37.1% 0.0835 153.05) 61.3%,
+    oklch(38.41% 0.0873 152.71) 64.5%,
+    oklch(39.67% 0.0908 152.47) 67.7%,
+    oklch(40.98% 0.0942 152.32) 71%,
+    oklch(42.33% 0.0975 152.27) 74.2%,
+    oklch(43.7% 0.1008 152.29) 77.4%,
+    oklch(45.06% 0.104 152.36) 80.6%,
+    oklch(46.38% 0.107 152.47) 83.9%,
+    oklch(47.63% 0.1098 152.6) 87.1%,
+    oklch(48.79% 0.1123 152.74) 90.3%,
+    oklch(49.81% 0.1146 152.86) 93.5%,
+    oklch(50.69% 0.1166 152.96) 96.8%,
+    oklch(51.37% 0.1181 153.01) 100%
+  );
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+.balance {
+  color: var(--accent-gold);
+  font-size: 1.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bolder;
+  margin-bottom: 5px;
+  margin-top: 3px;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.497);
+  padding-bottom: 10px;
+}
+
+.brand-icon {
+  font-size: 1.7rem;
+  color: rgb(20, 74, 20);
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sum {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.green {
+  color: green;
+}
+.red {
+  color: rgb(191, 16, 16);
+}
+
+.trans-form {
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  background: linear-gradient(
+    135deg in oklch,
+    oklch(91.48% 0.0281 216.41) 0%,
+    oklch(91.27% 0.0291 216.64) 3.2%,
+    oklch(91.02% 0.0304 216.91) 6.5%,
+    oklch(90.75% 0.0319 217.21) 9.7%,
+    oklch(90.45% 0.0335 217.55) 12.9%,
+    oklch(90.12% 0.0353 217.92) 16.1%,
+    oklch(89.77% 0.0372 218.32) 19.4%,
+    oklch(89.39% 0.0393 218.74) 22.6%,
+    oklch(88.99% 0.0413 219.18) 25.8%,
+    oklch(88.57% 0.0434 219.64) 29%,
+    oklch(88.13% 0.0455 220.11) 32.3%,
+    oklch(87.67% 0.0476 220.6) 35.5%,
+    oklch(87.2% 0.0496 221.09) 38.7%,
+    oklch(86.71% 0.0515 221.6) 41.9%,
+    oklch(86.22% 0.0533 222.1) 45.2%,
+    oklch(85.71% 0.055 222.61) 48.4%,
+    oklch(85.18% 0.0564 223.12) 51.6%,
+    oklch(84.59% 0.0579 223.67) 54.8%,
+    oklch(83.95% 0.0593 224.27) 58.1%,
+    oklch(83.26% 0.0607 224.91) 61.3%,
+    oklch(82.53% 0.0621 225.58) 64.5%,
+    oklch(81.78% 0.0634 226.26) 67.7%,
+    oklch(81.01% 0.0647 226.95) 71%,
+    oklch(80.24% 0.0659 227.64) 74.2%,
+    oklch(79.49% 0.0671 228.32) 77.4%,
+    oklch(78.75% 0.0682 228.98) 80.6%,
+    oklch(78.05% 0.0693 229.61) 83.9%,
+    oklch(77.39% 0.0702 230.19) 87.1%,
+    oklch(76.78% 0.0711 230.73) 90.3%,
+    oklch(76.25% 0.0719 231.21) 93.5%,
+    oklch(75.78% 0.0727 231.63) 96.8%,
+    oklch(75.41% 0.0733 231.96) 100%
+  );
+  border-radius: 10px;
+  gap: 15px;
+  overflow: hidden;
+}
+
+.trans-form label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+.trans-form input,
+.trans-form select {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border: 1px solid var(--cream-bg);
+  border-radius: 6px;
+  outline: none;
+  font-family: inherit;
+}
+.addT {
+  font-weight: 700;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.type-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #ebe4d8;
+  padding: 2px;
+  border-radius: 8px;
+}
+
+.toggle-btn {
+  border: none;
+  background: transparent;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.toggle-btn.active {
+  background-color: #ffffff;
+}
+
+/* FILTER SECTION */
+
+.filter-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-pills {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  overflow: auto;
+  scrollbar-width: none;
+}
+
+.pill {
+  font-size: 0.7rem;
+  background-color: rgb(239, 238, 238);
+  padding: 5px 8px;
+  border: 1px solid rgb(210, 208, 208);
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.pill.active {
+  background-color: var(--accent-gold);
+}
+
+.history-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.history-header {
+  font-weight: 700;
+}
+
+.transaction-list {
+  background-color: #faf8f5;
+  border-radius: 10px;
+  padding: 10px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.transaction-item:last-child {
+  border-bottom: none;
+}
+
+.transaction-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(211, 210, 210, 0.687);
+  padding: 5px;
+}
+
+.delete-btn {
+  border: 1px solid transparent;
+  color: grey;
+  cursor: pointer;
+}
+
+#submit {
+  background: linear-gradient(90deg in oklch, oklch(61.81% 0.1251 168.04) 0.0%, oklch(46.07% 0.0873 174.37) 25.0%, oklch(33.08% 0.0593 181.76) 50.0%, oklch(22.07% 0.0382 189.15) 75.0%, oklch(13.04% 0.0222 196.76) 100.0%);
+  color: white;
+  cursor: pointer;
+  padding: 10px;
+  border: 1px solid transparent;
+}
+
+#submit:hover {
+  background: rgb(14, 71, 14);
+}
+
+#search {
+  padding: 5px;
+  border: 1px solid rgb(210, 208, 208);
+  border-radius: 5px;
+  outline: none;
+}
+
+#category {
+  cursor: pointer;
+}
+
+@media screen and (min-width: 800px) {
+  body {
+    gap: 30px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(320px, 1fr) 1.5fr;
+    grid-template-rows: auto auto 1fr;
+    grid-template-areas:
+      "header header"
+      "main filter-section"
+      "main transaction-history";
+    align-items: start;
+  }
+
+  header {
+    grid-area: header;
+    margin-bottom: 20px;
+  }
+
+  main {
+    grid-area: main;
+    position: sticky;
+    top: 15px;
+  }
+
+  .filter-section {
+    grid-area: filter-section;
+  }
+
+  .history-section {
+    grid-area: transaction-history;
+  }
+
+  .menu {
+    display: none;
+  }
+}

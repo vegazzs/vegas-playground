@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Ledger Project</title>
+    <link rel="stylesheet" href="expense.css" />
+    <script
+      src="https://kit.fontawesome.com/20b410e4bd.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="expense.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="logo-div">
+        <i class="fa-solid fa-clipboard-list brand-icon"></i>
+        <h4>EXPENSE LEDGER</h4>
+      </div>
+      <div class="dateAva-con">
+        <div class="date" id="header-date"></div>
+      </div>
+    </header>
+
+    <main>
+      <!--for the balance card-->
+      <section class="balance-card">
+        <small class="grey">Total Balance</small>
+        <p class="balance" id="total-balance">&#8358;428,500.00</p>
+        <div class="sum">
+          <div class="income">
+            <p class="grey">
+              <i class="fa-solid fa-arrow-down green"></i>Income
+            </p>
+            <p id="total-income">&#8358;620,000.00</p>
+          </div>
+          <div class="expense">
+            <p class="grey"><i class="fa-solid fa-arrow-up red"></i>Expense</p>
+            <p id="total-expense">&#8358;191,500.00</p>
+          </div>
+        </div>
+      </section>
+
+      <!--FORM SECTION-->
+      <section class="trans-form">
+        <p class="addT">Add Transaction</p>
+        <form id="transaction-form">
+          <label for="description">Description/Title</label>
+          <input
+            type="text"
+            id="description"
+            placeholder="e.g Grocery shopping"
+            required
+          />
+          <!--amount and type-->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="amount">Amount</label>
+              <input
+                type="number"
+                id="amount"
+                placeholder="0.00"
+                min="0"
+                step="500"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label>Type</label>
+              <div class="type-toggle">
+                <button
+                  type="button"
+                  class="toggle-btn active"
+                  data-type="income"
+                >
+                  Income
+                </button>
+                <button type="button" class="toggle-btn" data-type="expense">
+                  Expense
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <label for="category">Category</label>
+          <select id="category">
+            <option>Food & Dining</option>
+            <option>Transport</option>
+            <option>Bills & Utilities</option>
+            <option>Entertainment</option>
+            <option>Other</option>
+          </select>
+
+          <input type="submit" id="submit" value="Add Transaction" />
+        </form>
+      </section>
+    </main>
+
+    <section class="filter-section">
+      <div class="filter-pills">
+        <button type="button" class="pill active" data-category="all">
+          All
+        </button>
+        <button type="button" class="pill" data-category="Food & Dining">
+          Food
+        </button>
+        <button type="button" class="pill" data-category="Transport">
+          Transport
+        </button>
+        <button type="button" class="pill" data-category="Bills & Utilities">
+          Bills
+        </button>
+        <button type="button" class="pill" data-category="Entertainment">
+          Entertainment
+        </button>
+        <button type="button" class="pill" data-category="Other">Other</button>
+        <button type="button" class="pill" data-category="Income">
+          Income
+        </button>
+        <button type="button" class="pill" data-category="Expense">
+          Expense
+        </button>
+      </div>
+      <input type="search" id="search" placeholder="Search Transaction" />
+    </section>
+
+    <!--HISTORY SECTION-->
+    <section class="history-section">
+      <div class="history-header">
+        <p>Transaction History <span id="trans-count">(3)</span></p>
+      </div>
+      <!--EMPTY STATE-->
+      <p id="empty-state" class="empty-state" hidden>
+        No transactions yet — add an entry or adjust your filter.
+      </p>
+
+      <!--TRANSACTION LIST-->
+      <ul id="transaction-list" class="transaction-list"></ul>
+    </section>
+  </body>
+</html>
