@@ -67,7 +67,7 @@ vegas-playground-projects/
 
 ## Author
 
-Built by **Vegas** — a developer learning and building in public, one small project at a time.
+Built by [**Vegas**](https://vegazs.xyz) — a developer always learning and building real products.
 
 ## License
 
